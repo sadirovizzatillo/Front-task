@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { createColumnHelper } from '@tanstack/vue-table'
 import { ref, reactive, computed, h } from 'vue'
-import DataTable from './DataTable.vue'
-import Button from './ui/Button.vue'
-import Input from './ui/Input.vue'
-import Label from './ui/Label.vue'
-import ConfirmActionDialog from './ConfirmActionDialog.vue'
+import DataTable from '../components/DataTable.vue'
+import Button from '../components/ui/Button.vue'
+import Input from '../components/ui/Input.vue'
+import Label from '../components/ui/Label.vue'
+import ConfirmActionDialog from '../components/ConfirmActionDialog.vue'
 
 // Types
 interface User {
